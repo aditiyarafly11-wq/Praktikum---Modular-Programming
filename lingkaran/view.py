@@ -17,11 +17,12 @@ def tampilkan_submenu() -> None:
             os.system("cls")
             break
         else:
-            jari_jari = float( input("Masukkan nilai jari-jari: ") )
-            match pilihan:
-                case 1:
-                    hitung_keliling(jari_jari)
-                case 2:
-                    hitung_luas(jari_jari)
-                case _:
-                    print("Pilihan tidak sesuai. Silakan ulangi lagi.")
+             match pilihan:
+                 case 1:
+                     jari_jari = float(input("Masukkan nilai jari-jari: "))
+                     print(f"Keliling Lingkaran = {hitung_keliling(jari_jari)}")
+                 case 2:
+                     jari_jari = float(input("Masukkan nilai jari-jari: "))
+                     print(f"Luas lingkaran = {hitung_luas(jari_jari)}")
+                 case _:
+                     print("Pilihan tidak sesuai. Silakan ulangi lagi.")
